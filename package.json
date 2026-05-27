@@ -1,0 +1,12 @@
+{
+  "name": "realizacion-vr",
+  "version": "0.1.0",
+  "description": "Experiencia VR: vivir el yo realizado. Penthouse skyline.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
